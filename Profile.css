@@ -1,0 +1,81 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f4f6;
+}
+
+/* Center the card */
+.SUVAM {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Card */
+.SUVAM1 {
+    background-color: white;
+    width: 320px;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Profile Image */
+.SUVAM3 {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Name */
+.SUVAM1 h1 {
+    font-size: 28px;
+    color: #222;
+}
+
+/* Role */
+.SUVAM1 h3 {
+    color: #6c3df4;
+    font-weight: 500;
+}
+
+/* Bio */
+.SUVAM4 {
+    color: #555;
+    line-height: 1.5;
+}
+
+/* Email */
+.GMAIL {
+    text-decoration: none;
+    color: #333;
+}
+
+/* Button */
+.SUVAM5 {
+    background-color: #6c3df4;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.BTN:hover {
+    background-color: #5830d6;
+}
